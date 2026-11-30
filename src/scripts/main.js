@@ -67,10 +67,10 @@ document.addEventListener('keydown', (keyboardEvent) => {
   }
 
   if (
-    keyboardEvent.key === 'ArrowLeft' ||
-    keyboardEvent.key === 'ArrowRight' ||
-    keyboardEvent.key === 'ArrowUp' ||
-    keyboardEvent.key === 'ArrowDown'
+    keyboardEvent.key === 'ArrowLeft'
+    || keyboardEvent.key === 'ArrowRight'
+    || keyboardEvent.key === 'ArrowUp'
+    || keyboardEvent.key === 'ArrowDown'
   ) {
     keyboardEvent.preventDefault();
   }
@@ -125,8 +125,8 @@ gameField.addEventListener('touchend', (touchEvent) => {
   const differenceY = touchEndY - touchStartY;
 
   if (
-    Math.abs(differenceX) < minSwipeDistance &&
-    Math.abs(differenceY) < minSwipeDistance
+    Math.abs(differenceX) < minSwipeDistance
+    && Math.abs(differenceY) < minSwipeDistance
   ) {
     return;
   }
